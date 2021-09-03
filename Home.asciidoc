@@ -1,0 +1,4 @@
+:myname: marcoster
+Welcome to the zephyr-watch-hardware wiki!
+
+My name is {myname}.
